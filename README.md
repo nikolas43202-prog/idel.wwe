@@ -1,4 +1,7 @@
+# Sam visal
 # Student Data Analysis
+# Project Title
+Student Performance Analysis
 
 ## Demo Link
 Link to the project.
@@ -38,4 +41,4 @@ Download the project files.
 Completed.
 
 ## Credits
-Created by [visal].
+Created by sam visal.
